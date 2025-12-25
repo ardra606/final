@@ -1,0 +1,84 @@
+/* Page heading */
+h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #ff7a18;
+  margin-top: 30px;
+}
+
+p {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Product grid */
+.card-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Product card */
+.card {
+  background: linear-gradient(180deg, #ffffff, #fff3e6);
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(255, 122, 24, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(255, 122, 24, 0.25);
+}
+
+/* Product image */
+.product-img {
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+/* Titles */
+.card h3 {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #2b2b2b;
+  margin: 10px 0;
+}
+
+/* Price */
+.card p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff7a18;
+  margin: 10px 0 20px;
+}
+
+/* View details button */
+.view-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 25px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.view-btn:hover {
+  background: linear-gradient(135deg, #ff6a00, #ffa726);
+  transform: scale(1.05);
+}

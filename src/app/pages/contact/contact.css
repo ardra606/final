@@ -1,0 +1,96 @@
+/* MAIN CONTAINER */
+.contact-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* PAGE TITLE */
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  color: #ff7a00;
+  margin-bottom: 10px;
+}
+
+.page-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* SUPPORT CARDS */
+.support-card {
+  background: #fffaf5;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #ff9900;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.support-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* CARD HEADINGS */
+.support-card h3 {
+  color: #ff7a00;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* CARD TEXT */
+.support-card p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+/* FOOTER HELP SECTION */
+.help-footer {
+  margin-top: 60px;
+  padding: 20px;
+  background-color: #fffbf7;
+  border-left: 5px solid #ff9900;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.help-footer p {
+  font-size: 15px;
+  color: #444;
+}
+
+.help-footer strong {
+  color: #ff7a00;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .support-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-title {
+    font-size: 28px;
+  }
+}

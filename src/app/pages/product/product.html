@@ -1,0 +1,29 @@
+
+<h2>Product Page</h2>
+<p>Check out our amazing products!</p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+@if (product.length > 0) {
+  <div class="card-container">
+    @for (item of product; track item.id) {
+      <div class="card">
+        <img [src]="item.image" class="product-img" />
+        <h3>{{ item.name }}</h3>
+        <h2>{{ item.title }}</h2>
+        <p>Price: ${{ item.price }}</p>
+       <a [routerLink]="['/singleview-list', item.id]" class="view-btn">View Details</a>
+
+      </div>
+    }
+  </div>
+}

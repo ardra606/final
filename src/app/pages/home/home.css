@@ -1,0 +1,75 @@
+/* ---------- HERO SECTION ---------- */
+.hero {
+  background: linear-gradient(135deg, #ff7a18, #ffb347);
+  padding: 80px 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* ---------- BENEFITS SECTION ---------- */
+.benefits {
+  background-color: #fff3e6;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.benefits h2 {
+  font-size: 32px;
+  color: #ff7a18;
+  margin-bottom: 40px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.benefit-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #2b2b2b;
+  box-shadow: 0 8px 20px rgba(255, 122, 24, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ---------- BRAND SECTION ---------- */
+.brand {
+  background: linear-gradient(135deg, #fff, #fff3e6);
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.brand h2 {
+  font-size: 30px;
+  color: #ff7a18;
+  margin-bottom: 15px;
+}
+
+.brand p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 17px;
+  color: #555;
+  line-height: 1.6;
+}
